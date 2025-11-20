@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="loading()">
+    <!-- onclick -->
+    <h2 id="one"> this is heading tag </h2>
+    <button onclick="party()"> Click here</button><br><br><br>
+    <!-- onmouseover -->
+    <button onmouseover="funname()">mouse</button><br><br><br>
+    <!-- onmouseout -->
+    <button onmouseout="out()" >mouseoput</button><br><br><br>
+    <!-- onfocus -->
+     <form >
+        <input type="text" onfocus="focus_mouse()">
+     </form> <br><br><br>
+     <!-- onsubmit -->
+     <form onsubmit="sub()">
+        <input type="text">
+        <button>submit</button>
+     </form><br><br><br>
+
+     <!-- onchange -->
+      <input type="text" id="tent">
+
+
+
+
+    <script>
+        // onmouse
+        function party(){
+            var plan = document.querySelector("#one")
+            plan.textContent = "yes this is h2 tag "
+
+        }
+        // onmouseover
+        function funname(){
+            alert("you moved the mouse cursor on the button" )
+        }
+        // onmouseout
+        function out(){
+            alert("you moved the mouse cursor on out of the button ")
+        } 
+        // onfocus 
+        function focus_mouse(){
+            var inp = document.querySelector("input")
+            inp.style.backgroundColor = "pink"
+            
+
+        }
+        // onsubmit
+        function sub(){
+            alert("form submitted successfully")
+
+        }
+        // onload
+        function loading(){
+            alert("page loaded successfully")
+        }
+        // onchange
+        var name1=document.querySelector("#tent") 
+        name1.onchange = function(){
+            console.log("the addes content is :"+name1.value)
+
+        }
+        
+    </script>
+</body>
+</html>
